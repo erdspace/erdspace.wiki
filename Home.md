@@ -2,6 +2,8 @@ Welcome to the erdspace wiki!
 
 https://www.erdspace.com
 
+mail : erdspace@gmail.com
+
 ### Summary of key features
 1. Do not store modeling results in the server database.
 - You have to download/upload to the local file system and manage the file yourself.
