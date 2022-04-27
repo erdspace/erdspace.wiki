@@ -24,6 +24,8 @@ https://www.erdspace.com
 - You can adjust the order and width of the attributes.
 - You can drag and drop attributes to move/copy to another entity.
 
+8. Generate MyBatis mapper, JPA Entity sources.
+
 * This article has been translated through a translator, so please understand even if it's awkward.
 
 
@@ -48,3 +50,5 @@ https://www.erdspace.com
   - 엔티티 작성할 때 논리명을 입력하고 엔터를 치면 사전에 정의한 내용을 적용합니다.
   - 어트리뷰트 순서와 넓이를 조정할 수 있습니다.
   - 어트리뷰트 드래그&드랍으로 다른 엔티티로 이동/복사할 수 있습니다.
+
+8. MyBatis Mapper, JPA Entity 소스 생성
